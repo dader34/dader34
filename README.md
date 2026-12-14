@@ -1,5 +1,3 @@
-# Readme
-
 ### Hello, i'm Danner
 
 ## About Me
